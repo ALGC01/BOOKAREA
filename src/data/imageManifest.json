@@ -1,0 +1,103 @@
+{
+  "generatedAt": "2026-10-31T14:00:42.418Z",
+  "totalPhotographs": 0,
+  "missingFolders": [],
+  "folders": [
+    {
+      "folder": "everyday/red-top-blue-jeans",
+      "exists": true,
+      "images": [],
+      "invalid": []
+    },
+    {
+      "folder": "everyday/white-grey-tshirt-blue-outfit",
+      "exists": true,
+      "images": [],
+      "invalid": []
+    },
+    {
+      "folder": "everyday/yellow-white-brown-chunni",
+      "exists": true,
+      "images": [],
+      "invalid": []
+    },
+    {
+      "folder": "navratri/blue-white-wave-pattern",
+      "exists": true,
+      "images": [],
+      "invalid": []
+    },
+    {
+      "folder": "navratri/saurashtra-bharat-kaam",
+      "exists": true,
+      "images": [],
+      "invalid": []
+    },
+    {
+      "folder": "navratri/red-chaniya-white-chunni",
+      "exists": true,
+      "images": [],
+      "invalid": []
+    },
+    {
+      "folder": "navratri/purple-chaniya-yellow-chunni",
+      "exists": true,
+      "images": [],
+      "invalid": []
+    },
+    {
+      "folder": "navratri/black-rajasthani-inspired",
+      "exists": true,
+      "images": [],
+      "invalid": []
+    },
+    {
+      "folder": "special-outfits/blue-saree",
+      "exists": true,
+      "images": [],
+      "invalid": []
+    },
+    {
+      "folder": "special-outfits/white-full-length-dress",
+      "exists": true,
+      "images": [],
+      "invalid": []
+    },
+    {
+      "folder": "special-outfits/light-pink-outfit",
+      "exists": true,
+      "images": [],
+      "invalid": []
+    },
+    {
+      "folder": "portraits/smiling",
+      "exists": true,
+      "images": [],
+      "invalid": []
+    },
+    {
+      "folder": "portraits/expressions",
+      "exists": true,
+      "images": [],
+      "invalid": []
+    },
+    {
+      "folder": "portraits/candid",
+      "exists": true,
+      "images": [],
+      "invalid": []
+    },
+    {
+      "folder": "details/closeups",
+      "exists": true,
+      "images": [],
+      "invalid": []
+    },
+    {
+      "folder": "details/memories",
+      "exists": true,
+      "images": [],
+      "invalid": []
+    }
+  ]
+}

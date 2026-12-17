@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-10-31T14:00:42.418Z",
-  "totalPhotographs": 0,
+  "generatedAt": "2026-12-17T09:30:00.692Z",
+  "totalPhotographs": 15,
   "missingFolders": [],
   "folders": [
     {
@@ -12,91 +12,166 @@
     {
       "folder": "everyday/white-grey-tshirt-blue-outfit",
       "exists": true,
-      "images": [],
+      "images": [
+        {
+          "file": "Screenshot_20260927_134213.jpg",
+          "src": "everyday/white-grey-tshirt-blue-outfit/Screenshot_20260927_134213.jpg"
+        }
+      ],
       "invalid": []
     },
     {
       "folder": "everyday/yellow-white-brown-chunni",
       "exists": true,
-      "images": [],
+      "images": [
+        {
+          "file": "IMG_20261206_093844.jpg",
+          "src": "everyday/yellow-white-brown-chunni/IMG_20261206_093844.jpg"
+        }
+      ],
       "invalid": []
     },
     {
       "folder": "navratri/blue-white-wave-pattern",
       "exists": true,
-      "images": [],
+      "images": [
+        {
+          "file": "IMG_20261206_093724.jpg",
+          "src": "navratri/blue-white-wave-pattern/IMG_20261206_093724.jpg"
+        }
+      ],
       "invalid": []
     },
     {
       "folder": "navratri/saurashtra-bharat-kaam",
       "exists": true,
-      "images": [],
+      "images": [
+        {
+          "file": "Screenshot_20261020_042423.jpg",
+          "src": "navratri/saurashtra-bharat-kaam/Screenshot_20261020_042423.jpg"
+        }
+      ],
       "invalid": []
     },
     {
       "folder": "navratri/red-chaniya-white-chunni",
       "exists": true,
-      "images": [],
+      "images": [
+        {
+          "file": "Screenshot_20261216_140830.jpg",
+          "src": "navratri/red-chaniya-white-chunni/Screenshot_20261216_140830.jpg"
+        }
+      ],
       "invalid": []
     },
     {
       "folder": "navratri/purple-chaniya-yellow-chunni",
       "exists": true,
-      "images": [],
+      "images": [
+        {
+          "file": "Screenshot_20261020_000543.jpg",
+          "src": "navratri/purple-chaniya-yellow-chunni/Screenshot_20261020_000543.jpg"
+        }
+      ],
       "invalid": []
     },
     {
       "folder": "navratri/black-rajasthani-inspired",
       "exists": true,
-      "images": [],
+      "images": [
+        {
+          "file": "Screenshot_20260927_134231.jpg",
+          "src": "navratri/black-rajasthani-inspired/Screenshot_20260927_134231.jpg"
+        }
+      ],
       "invalid": []
     },
     {
       "folder": "special-outfits/blue-saree",
       "exists": true,
-      "images": [],
+      "images": [
+        {
+          "file": "download.jpg",
+          "src": "special-outfits/blue-saree/download.jpg"
+        }
+      ],
       "invalid": []
     },
     {
       "folder": "special-outfits/white-full-length-dress",
       "exists": true,
-      "images": [],
+      "images": [
+        {
+          "file": "Screenshot_20261016_174238.jpg",
+          "src": "special-outfits/white-full-length-dress/Screenshot_20261016_174238.jpg"
+        }
+      ],
       "invalid": []
     },
     {
       "folder": "special-outfits/light-pink-outfit",
       "exists": true,
-      "images": [],
+      "images": [
+        {
+          "file": "Screenshot_20260927_134220.jpg",
+          "src": "special-outfits/light-pink-outfit/Screenshot_20260927_134220.jpg"
+        }
+      ],
       "invalid": []
     },
     {
       "folder": "portraits/smiling",
       "exists": true,
-      "images": [],
+      "images": [
+        {
+          "file": "IMG_20261206_093823.jpg",
+          "src": "portraits/smiling/IMG_20261206_093823.jpg"
+        }
+      ],
       "invalid": []
     },
     {
       "folder": "portraits/expressions",
       "exists": true,
-      "images": [],
+      "images": [
+        {
+          "file": "IMG_20261206_093859.jpg",
+          "src": "portraits/expressions/IMG_20261206_093859.jpg"
+        }
+      ],
       "invalid": []
     },
     {
       "folder": "portraits/candid",
       "exists": true,
-      "images": [],
+      "images": [
+        {
+          "file": "Screenshot_20260927_134238.jpg",
+          "src": "portraits/candid/Screenshot_20260927_134238.jpg"
+        }
+      ],
       "invalid": []
     },
     {
       "folder": "details/closeups",
       "exists": true,
-      "images": [],
+      "images": [
+        {
+          "file": "IMG_20261206_093738.jpg",
+          "src": "details/closeups/IMG_20261206_093738.jpg"
+        }
+      ],
       "invalid": []
     },
     {
       "folder": "details/memories",
       "exists": true,
-      "images": [],
+      "images": [
+        {
+          "file": "Screenshot_20260927_134159.jpg",
+          "src": "details/memories/Screenshot_20260927_134159.jpg"
+        }
+      ],
       "invalid": []
     }
   ]
